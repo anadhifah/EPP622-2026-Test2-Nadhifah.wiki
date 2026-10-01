@@ -28,15 +28,17 @@ Copy the files for test2 into your raw_data_test2 folder.
 
 ```bash
 # create bash script import_data
-nano import_data
+nano import_data.sh
 # bash script
-for file in /lustre/isaac24/proj/UTK0505/test2/reads*fastq.gz
+for file in /lustre/isaac24/proj/UTK0505/test2/reads/*fastq.gz
 do
 	echo $file
 	cp $file .
 done
-# save file using Ctrl + O
+# save file using Ctrl + O + Enter
 # exit using Ctrl + X
+# run bash script import_data.sh
+bash import_data.sh
 ```
 
 for file in /lustre/isaac24/proj/UTK0505/module2_data/lab_data/*fastq.gz
