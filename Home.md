@@ -14,9 +14,12 @@ Navigate to project directory
 ```bash
 cd /lustre/isaac24/proj/UTK0505/anadhif1/
 ```
+Create a folder to hold test 2 and work on this directory
+```bash
+mkdir test2
+cd test2
+```
 
-# If you do not have access to the course directory, but have access to sphinx, you can access the data here:
-cd /pickett_sphinx/teaching/EPP622_2026
 
 ```bash
 commands
