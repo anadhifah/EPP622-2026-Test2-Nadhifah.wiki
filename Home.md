@@ -19,7 +19,31 @@ Create a folder to hold test 2 and work on this directory
 mkdir test2
 cd test2
 ```
+Create a folder for raw_data and work on this directory
+```bash
+mkdir raw_data_test2
+cd raw_data_test2
+```
+Copy the files for test2 into your raw_data_test2 folder.
 
+```bash
+# create bash script import_data
+nano import_data
+# bash script
+for file in /lustre/isaac24/proj/UTK0505/test2/reads*fastq.gz
+do
+	echo $file
+	cp $file .
+done
+# save file using Ctrl + O
+# exit using Ctrl + X
+```
+
+for file in /lustre/isaac24/proj/UTK0505/module2_data/lab_data/*fastq.gz
+do
+	echo $file
+	cp $file .
+done
 
 ```bash
 commands
