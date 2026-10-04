@@ -78,7 +78,7 @@ This gives the total reads, then the total bases, then the average read length f
 
 MultiQC report path and name: `/lustre/isaac24/proj/UTK0505/anadhif1/test2/01_fastqc/multiqc_report01.html`
 
-Or can be accessed [here](https://drive.google.com/file/d/1FnSbSuMJdkQ878W90rjzJT0NDK4M9Btr//preview:
+Or can be accessed [here:](https://drive.google.com/file/d/1FnSbSuMJdkQ878W90rjzJT0NDK4M9Btr/preview:
 https://google.com)
 
 One sample has adapter and polyG issues, one sample has low quality, one sample has low coverage, and one is problem free. Label each sample below with its quality issues.
