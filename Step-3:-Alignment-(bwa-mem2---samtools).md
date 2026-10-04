@@ -120,4 +120,4 @@ bash snp-calling.sh
 
 bcftools stats report path and name: `/lustre/isaac24/proj/UTK0505/anadhif1/test2/04_bcftools/test2_data.raw.stats.txt`
 
-[[## Step 5: Filtering (bcftools filter)]]
+[[Step 5: Filtering (bcftools filter)]]
