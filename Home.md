@@ -77,17 +77,19 @@ This gives the total reads, then the total bases, then the average read length f
 ### Results
 
 MultiQC report path and name: `/lustre/isaac24/proj/UTK0505/anadhif1/test2/01_fastqc/multiqc_report01.html`
+[Access here:](https://drive.google.com/file/d/1FnSbSuMJdkQ878W90rjzJT0NDK4M9Btr/view?usp=drive_link)
 
 One sample has adapter and polyG issues, one sample has low quality, one sample has low coverage, and one is problem free. Label each sample below with its quality issues.
 For each sample, report R1 + R2.
 
 | Sample | Total reads | Total bases | Quality issues? |
 | --- | --- | --- | --- |
-| A | 804650 | 120697500 | Good |
-| B | 160930 | 24139500  | low coverage |
-| C | 804650 | 120697500 | adapter and polyG issues |
-| D | 804650 | 120697500 | low quality |
+| A | 804650 | 120697500 | No issues/Good |
+| B | 160930 | 24139500  | Low coverage |
+| C | 804650 | 120697500 | Adapter and polyG issues |
+| D | 804650 | 120697500 | Low quality |
 
+Comments:
 ## Step 2: Read Trimming and Filtering (fastp)
 
 WARNING: Because these reads are simulated, fastp fails to identify that they need poly-G tail trimming. Turn that on with a flag.
