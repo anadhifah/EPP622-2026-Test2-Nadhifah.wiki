@@ -63,12 +63,6 @@ done
 ```bash
 multiqc .
 ```
-Comments 
-
-```
-commands
-```
-
 MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
 
 ```
@@ -82,14 +76,14 @@ This gives the total reads, then the total bases, then the average read length f
 
 ### Results
 
-MultiQC report path and name: `_______`
+MultiQC report path and name: `/lustre/isaac24/proj/UTK0505/anadhif1/test2/01_fastqc/multiqc_report01.html`
 
 One sample has adapter and polyG issues, one sample has low quality, one sample has low coverage, and one is problem free. Label each sample below with its quality issues.
 For each sample, report R1 + R2.
 
 | Sample | Total reads | Total bases | Quality issues? |
 | --- | --- | --- | --- |
-| A | \- | \- | \- |
+| A | \R1 804650 | \- | \- |
 | B | \- | \- | \- |
 | C | \- | \- | \- |
 | D | \- | \- | \- |
