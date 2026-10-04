@@ -41,16 +41,6 @@ done
 bash import_data.sh
 ```
 
-for file in /lustre/isaac24/proj/UTK0505/module2_data/lab_data/*fastq.gz
-do
-	echo $file
-	cp $file .
-done
-
-```bash
-commands
-```
-
 ## Step 1: Quality Control (FastQC + MultiQC)
 
 Create a folder for fastqc work
