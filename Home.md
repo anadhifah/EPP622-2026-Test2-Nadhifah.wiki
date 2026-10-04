@@ -53,8 +53,26 @@ commands
 
 ## Step 1: Quality Control (FastQC + MultiQC)
 
-### Commands
-
+Create a folder for fastqc work
+```bash
+mkdir 01_fastqc
+```
+lets get symbolic links, which will also mean we don't need to specify an output directory.
+```bash
+ln -s ../raw_data_test2/*fastq.gz .
+ls -l
+```
+### fastqc
+```bash
+for file in *fastq.gz
+do
+    fastqc -t 2 $file
+done
+```
+### multiqc
+```bash
+multiqc .
+```
 Comments 
 
 ```
