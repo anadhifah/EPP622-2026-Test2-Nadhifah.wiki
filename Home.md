@@ -83,7 +83,8 @@ For each sample, report R1 + R2.
 
 | Sample | Total reads | Total bases | Quality issues? |
 | --- | --- | --- | --- |
-| A | \R1 804650 | \- | \- |
+| A | R1 804650 | R1 120697500 | \- |
+|   | R2 804650 | R2 120697500 |    |
 | B | \- | \- | \- |
 | C | \- | \- | \- |
 | D | \- | \- | \- |
