@@ -15,7 +15,7 @@ bcftools stats test2_data.filteredgentle.vcf.gz > test2_data.filteredgentle.stat
 
 #filtering stringent
 bcftools filter -i 'TYPE="snp" & QUAL>=30 & INFO/DP>=10 & INFO/MQ>=40' -o test2_data.filteredstringent.vcf.gz test2_data.raw.vcf.gz
-bcftools stats test2_data.filteredgentle.vcf.gz > test2_data.filteredstringent.stats.txt
+bcftools stats test2_data.filteredstringent.vcf.gz > test2_data.filteredstringent.stats.txt
 ```
 
 ### Results
@@ -28,6 +28,6 @@ bcftools stats report path and name: for stringent filtering: `/lustre/isaac24/p
 | --- | --- |
 | raw | 4920 |
 | gentle | 4869 |
-| stringent | 4869 |
+| stringent | 4774 |
 
 [[Assignment Analysis - Questions to answer]]
