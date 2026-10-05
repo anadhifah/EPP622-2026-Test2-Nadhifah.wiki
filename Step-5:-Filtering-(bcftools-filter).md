@@ -36,18 +36,19 @@ bcftools stats report path and name: for stringent filtering: `/lustre/isaac24/p
 
 Link to the provided evaluate_snps_v4.py and truth_snps.vcf. Find the precision, recall and F1 for gently filtered and stringently filtered SNP sets.
 
-Example of how to run evaluate_snps_v4.py:
-
 ```bash
-python3 evaluate_snps_v4.py \
-    --truth truth_snps.vcf --calls <yourvcffile> \
-    --all-samples --tag strict --outdir outdir
-```
-
-```
-python3 evaluate_snps_v4.py \
-    --truth truth_snps.vcf --calls test2_data.filteredgentle.vcf.gz \
+#raw
+python3 /lustre/isaac24/proj/UTK0505/test2/check/evaluate_snps_v4.py \
+    --truth /lustre/isaac24/proj/UTK0505/test2/check/truth_snps.vcf --calls test2_data.raw.vcf.gz \
+    --all-samples --tag strict --outdir test2_data_raw_evaluation
+#gentle
+python3 /lustre/isaac24/proj/UTK0505/test2/check/evaluate_snps_v4.py \
+    --truth /lustre/isaac24/proj/UTK0505/test2/check/truth_snps.vcf --calls test2_data.filteredgentle.vcf.gz \
     --all-samples --tag strict --outdir test2_data_filteredgentle_evaluation
+#stringent
+python3 /lustre/isaac24/proj/UTK0505/test2/check/evaluate_snps_v4.py \
+    --truth /lustre/isaac24/proj/UTK0505/test2/check/truth_snps.vcf --calls test2_data.filteredstringent.vcf.gz \
+    --all-samples --tag strict --outdir test2_data_filteredstringent_evaluation
 ```
 
 ## Directory structure
@@ -62,18 +63,18 @@ From `this folder` that holds all my analysis, here is the directory structure (
 
 | Sample | Filter | TP | FP | FN | Precision | Recall | F1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | raw | \- | \- | \- | \- | \- | \- |
-| A | gentle | \- | \- | \- | \- | \- | \- |
-| A | strict | \- | \- | \- | \- | \- | \- |
-| B | raw | \- | \- | \- | \- | \- | \- |
-| B | gentle | \- | \- | \- | \- | \- | \- |
-| B | strict | \- | \- | \- | \- | \- | \- |
-| C | raw | \- | \- | \- | \- | \- | \- |
-| C | gentle | \- | \- | \- | \- | \- | \- |
-| C | strict | \- | \- | \- | \- | \- | \- |
-| D | raw | \- | \- | \- | \- | \- | \- |
-| D | gentle | \- | \- | \- | \- | \- | \- |
-| D | strict | \- | \- | \- | \- | \- | \- |
+| A | raw | 4875 | 0 | 125 | 1.0000 | 0.975 | 0.9873 |
+| A | gentle | 4864 | 0 | 136 | 1.0000 | 0.9728 | 0.9862 |
+| A | strict | 4772 | 0 | 228 | 1.0000 | 0.9544 | 0.9767 |
+| B | raw | 4422 | 23 | 578 | 0.9948 | 0.8844 | 0.9364 |
+| B | gentle | 4419 | 0 | 581 | 1.0000 | 0.8838 | 0.9383 |
+| B | strict | 4347 | 0 | 653 | 1.0000 | 0.8694 | 0.9301 |
+| C | raw | 4871 | 2 | 129 | 0.9996 | 0.9742 | 0.9867 |
+| C | gentle | 4865 | 0 | 135 | 1.0000 | 0.9730 | 0.9863 |
+| C | strict | 4772 | 0 | 228 | 1.0000 | 0.9544 | 0.9767 |
+| D | raw | 4859 | 15 | 141 | 0.9969 | 0.9718 | 0.9842 |
+| D | gentle | 4851 | 1 | 149 | 0.9998 | 0.9702 | 0.9848 |
+| D | strict | 4761 | 0 | 239 | 1.0000 | 0.9522 | 0.9755 |
 
 ## Assignment Analysis - Questions to answer
 
