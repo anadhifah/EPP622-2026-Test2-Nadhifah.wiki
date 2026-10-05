@@ -41,7 +41,7 @@ done
 bash import_data.sh
 ```
 
-## Step 1: Quality Control (FastQC + MultiQC)
+[[Step 1: Quality Control (FastQC + MultiQC)]]
 
 Create a folder for fastqc work
 ```bash
