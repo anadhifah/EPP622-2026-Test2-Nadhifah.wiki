@@ -29,6 +29,3 @@ Minimum one paragraph each.
 > What did the labs teach you that turned out to matter for evaluating the AI-generated code?
 
 > What is the value of learning about a computational genomics task before using AI for it — or is there none?
-
-
-[[hi]] next page
