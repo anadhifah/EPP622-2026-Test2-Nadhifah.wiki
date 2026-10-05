@@ -88,7 +88,7 @@ For each sample, report R1 + R2.
 | D | 804650 | 120697500 | Low quality |
 
 
-## Step 2: Read Trimming and Filtering (fastp)
+[[Step 2: Read Trimming and Filtering (fastp)]]
 
 WARNING: Because these reads are simulated, fastp fails to identify that they need poly-G tail trimming. Turn that on with a flag.
 
