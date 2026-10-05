@@ -74,8 +74,7 @@ multiqc .
 
 ### Results
 
-MultiQC report path and name: `/lustre/isaac24/proj/UTK0505/anadhif1/test2/03_bwamem2/mul
-tiqc_report_bwamem2.html`
+MultiQC report path and name: `/lustre/isaac24/proj/UTK0505/anadhif1/test2/03_bwamem2/multiqc_report_bwamem2.html`
 
 | Sample | % mapped | % properly paired | Mean depth |
 | --- | --- | --- | --- |
