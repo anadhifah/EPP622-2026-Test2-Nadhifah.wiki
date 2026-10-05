@@ -43,3 +43,5 @@ For each sample, report R1 + R2.
 | B | 160930 | 24139500  | Low coverage |
 | C | 804650 | 120697500 | Adapter and polyG issues |
 | D | 804650 | 120697500 | Low quality |
+
+[[Step 2: Read Trimming and Filtering (fastp)]]
