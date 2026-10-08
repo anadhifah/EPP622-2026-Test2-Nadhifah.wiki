@@ -10,11 +10,11 @@ Stringent: exclude variants with a QUAL less than 30 or less than 10 total read 
 
 ```bash
 #filtering gentle
-bcftools filter -e 'TYPE="snp" & QUAL<20 & INFO/DP<5' -o test2_data.filteredgentle.vcf.gz test2_data.raw.vcf.gz
+bcftools filter -e 'TYPE="snp" & QUAL<20 | INFO/DP<5' -o test2_data.filteredgentle.vcf.gz test2_data.raw.vcf.gz
 bcftools stats test2_data.filteredgentle.vcf.gz > test2_data.filteredgentle.stats.txt
 
 #filtering stringent
-bcftools filter -e 'TYPE="snp" & QUAL<30 & INFO/DP<10 & INFO/MQ<40' -o test2_data.filteredstringent.vcf.gz test2_data.raw.vcf.gz
+bcftools filter -e 'TYPE="snp" & QUAL<30 | INFO/DP<10 | INFO/MQ<40' -o test2_data.filteredstringent.vcf.gz test2_data.raw.vcf.gz
 bcftools stats test2_data.filteredstringent.vcf.gz > test2_data.filteredstringent.stats.txt
 ```
 
