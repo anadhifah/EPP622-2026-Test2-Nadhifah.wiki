@@ -14,6 +14,8 @@ Minimum one paragraph each.
 
 
 > Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.
+<img width="1920" height="1140" alt="FP1" src="https://github.com/user-attachments/assets/a232b8b8-99a8-4053-9044-73b175861cb0" />
+
 
 
 ## AI Analysis - Pipeline Audit
