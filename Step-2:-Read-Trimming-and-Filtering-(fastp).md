@@ -75,10 +75,10 @@ For each sample, report R1 + R2. Use the reference genome size above to calculat
 
 | Sample | Reads before | Reads after | Mean length before | Mean length after |
 | --- | --- | --- | --- | --- |
-| A | 804650 | 804650 | 150 | 150 |
-| B | 160930 | 160930 | 150 | 150 |
-| C | 804650 | 788629 | 150 | 125 |
-| D | 804650 | 804650 | 150 | 150 |
+| A | 1609300 | 1609300 | 300 | 300 |
+| B | 321860 | 321860 | 300 | 300 |
+| C | 1609300 | 1577258 | 300 | 251.7 |
+| D | 1609300 | 1609300 | 300 | 300 |
 
 
 
