@@ -23,7 +23,12 @@ This image shows FP from sample B at position NC_001136.10:139,214. Based on the
 <img width="1920" height="1006" alt="FP2" src="https://github.com/user-attachments/assets/95ff7431-75c1-45c9-8757-f9334dffa0b9" />
 Another example of FP from sample B at position NC_001140.6:557,281. Based on the truth file, no variant is found but there is a variant G->C in the variant call file. Apparently, two samples in this site have G/G and one sample is unknown. Sample B shows C but with only 16.6% confidence. Thus, it should be filtered to avoid bias in the downstream analysis.
 
-
+## False Negative 1
+<img width="1920" height="995" alt="FN1" src="https://github.com/user-attachments/assets/27dfb829-23dc-4dc8-ac2b-880a69fbaed3" />
+This image shows the FN from position NC_001133.9:164,538. Truth file shows a variant G->A but the variant call file does not show a record of this variant. 
+## False Negative 2
+<img width="1920" height="1004" alt="FN2" src="https://github.com/user-attachments/assets/e339c01f-2d0e-430d-8df0-a34a1aa0e89f" />
+This image shows the FN from position NC_001133.9:160,949. Truth file also shows a variant G->A but the variant call file does not show a record of this variant.
 
 ## AI Analysis - Pipeline Audit
 
