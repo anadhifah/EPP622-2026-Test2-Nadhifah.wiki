@@ -3,7 +3,8 @@
 Minimum one paragraph each.
 
 > How did samples differ from each other in read count versus in read quality? Why does each matter for SNP calling?
-'Both read count and read quality are important for SNP calling. Read count is how much reads that we have for each sample and this is important when we retrieve SNP, more counts provide more support for identifying genotypes. Meanwhile, read quality is also matter because it shows how confidence or reliable the sequencing is, minimizing the error. However, balance in both of them are the most important. High reads with high quality is the ideal condition so we can obtain stronger results. When we have sequence with high reads but poor quality, we will see the high false positive results. In contrast, when we have low coverage sequence but with high quality, it might still be a reliable result but also may be not sufficient.'
+
+`Both read count and read quality are important for SNP calling. Read count is how much reads that we have for each sample and this is important when we retrieve SNP, more counts provide more support for identifying genotypes. Meanwhile, read quality is also matter because it shows how confidence or reliable the sequencing is, minimizing the error. However, balance in both of them are the most important. High reads with high quality is the ideal condition so we can obtain stronger results. When we have sequence with high reads but poor quality, we will see the high false positive results. In contrast, when we have low coverage sequence but with high quality, it might still be a reliable result but also may be not sufficient.`
 
 > What are the relative merits and drawbacks of filtering? Interpret the above chart in terms of the original quality issues, and how those yielded different outcomes. When is filtering a good idea vs when it is it a bad idea? Think specifically about false positives vs false negatives.
 Filtering process can help us to 
