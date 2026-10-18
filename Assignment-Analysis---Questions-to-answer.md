@@ -9,10 +9,12 @@ Minimum one paragraph each.
 > What are the relative merits and drawbacks of filtering? Interpret the above chart in terms of the original quality issues, and how those yielded different outcomes. When is filtering a good idea vs when it is it a bad idea? Think specifically about false positives vs false negatives.
 
 `Generally, sequences with good number of coverage and good quality (sample A) yielded more SNPs than sample with low coverage (sample B). Sample B with the lowest coverage among all samples, has highest both false positive and false negative results, indicating that many incorrect calls and missed variants. Sample C and D, although both have problems at the beginning (adapter & poly-G and low quality reads, respectively), after filtering, they recovered higher SNPs with the number close to sample A. However, they still carry some number of false positive results. Sample D or sample with low quality reads has pretty high false positive results.`
+
 `Different mode of filtering process also impact in different results. Gentle filtering allows false positives decrease in sample B and sample D, but generally it increases the number of false negatives to all samples, indicating that more variants missed. Additionally, gentle filtering can also increase the precision or confidence of the results, although in sample D, we still see false positive. Meanwhile, strict filtering allows us to minimize the FP and precision, but also increase larger number of FN which means larger variants are missing. In this case, gentle filtering is a good idea, because it allows us to minimize the FP with not significant increase of FN, and we can still have higher precision.` 
 
 
 > Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.
+
 
 ## AI Analysis - Pipeline Audit
 
