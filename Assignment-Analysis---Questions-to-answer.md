@@ -30,7 +30,7 @@ This image shows the FN from position NC_001133.9:164,538. Truth file shows a va
 <img width="1920" height="1004" alt="FN2" src="https://github.com/user-attachments/assets/e339c01f-2d0e-430d-8df0-a34a1aa0e89f" />
 This image shows the FN from position NC_001133.9:160,949. Truth file also shows a variant G->A but the variant call file does not show a record of this variant.
 
-## AI Analysis - Pipeline Audit
+[[AI Analysis - Pipeline Audit]]
 
 This is an evaluation of the pipeline you generated at the beginning of the learning module. Provide full sentences and thoughtful rationale.
 
