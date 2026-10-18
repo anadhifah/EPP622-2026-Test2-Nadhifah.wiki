@@ -14,11 +14,12 @@ Minimum one paragraph each.
 
 
 > Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.
-`False Positive 1`
+
+##False Positive 1
 <img width="1920" height="930" alt="FP1" src="https://github.com/user-attachments/assets/e5e68f05-982e-4dc8-b386-eb653ebfc94a" />
 This image shows FP from sample B at position NC_001136.10:139,214. Based on the truth file, no variant is found. However, we can see in the variant call file, there is variant T->A is shown with 3 sequences have T/T but if we zoom in to the sample B, apparently it has 66.7% of T and 33.3% of A. Thus, false positive happens.
 
-`False Positive 2`
+##False Positive 2
 <img width="1920" height="1006" alt="FP2" src="https://github.com/user-attachments/assets/95ff7431-75c1-45c9-8757-f9334dffa0b9" />
 Another example of FP from sample B at position NC_001140.6:557,281. Based on the truth file, no variant is found but there is a variant G->C in the variant call file. Apparently, two samples in this site have G/G and one sample is unknown. Sample B shows C but with only 16.6% confidence. Thus, it should be filtered to avoid bias in the downstream analysis.
 
