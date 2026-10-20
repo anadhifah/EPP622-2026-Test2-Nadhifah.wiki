@@ -4,12 +4,13 @@ Create a folder for fastqc work
 ```bash
 mkdir 01_fastqc
 ```
-lets get symbolic links, which will also mean we don't need to specify an output directory.
+Get symbolic links, which will also mean we don't need to specify an output directory.
 ```bash
 ln -s ../raw_data_test2/*fastq.gz .
 ls -l
 ```
 ### fastqc
+fastqc is to look at the quality of our reads.
 ```bash
 for file in *fastq.gz
 do
@@ -17,10 +18,11 @@ do
 done
 ```
 ### multiqc
+multiqc is used for evaluating the quality of multiple reads in a single file.
 ```bash
 multiqc .
 ```
-MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
+MultiQC gives a rounded number for total reads and does not report total bases per sample. We use this code to find out those numbers. 
 
 ```bash
 for f in *.fastq.gz; do
