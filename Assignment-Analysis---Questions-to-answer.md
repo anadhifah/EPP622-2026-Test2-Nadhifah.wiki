@@ -26,6 +26,7 @@ Another example of FP from sample B at position NC_001140.6:557,281. Based on th
 ## False Negative 1
 <img width="1920" height="995" alt="FN1" src="https://github.com/user-attachments/assets/27dfb829-23dc-4dc8-ac2b-880a69fbaed3" />
 This image shows the FN from position NC_001133.9:164,538. Truth file shows a variant G->A but the variant call file does not show a record of this variant. In the tab sample on bottom right, it shows that only one sample that recovered this site but it is a homozygous A/A and in this sample B, there is no variant recovered. This might be caused by incorrect alignment or fewer depth in sample B. Thus, showing only one A/A might be a false negative.
+
 ## False Negative 2
 <img width="1920" height="1004" alt="FN2" src="https://github.com/user-attachments/assets/e339c01f-2d0e-430d-8df0-a34a1aa0e89f" />
 This image shows the FN from position NC_001133.9:160,949. Truth file also shows a variant G->A but the variant call file does not show a record of this variant. Here, different with the previous example, only one sample shows the G/A. However, in other samples including sample B, there is also no variant is recorded at this site. By having only one evidence of G/A is not sufficient to decide that this site has variant of G/A. Thus, it is also considered as false negative.
