@@ -2,7 +2,7 @@ Name: Ainun Nadhifah
 
 Server: Sphinx
 
-Repository URL: -
+Repository URL: https://github.com/anadhifah/EPP622-2026-Test2-Nadhifah/wiki
 
 ## Setup
 
