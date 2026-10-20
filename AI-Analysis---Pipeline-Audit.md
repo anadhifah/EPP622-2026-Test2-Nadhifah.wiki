@@ -14,14 +14,16 @@ Minimum one paragraph each.
 > Three things it got right.
 
 1. Installing required environment and packages
-Generally, AI provides the basic requirements for SNP calling, including installing samtools, bcftools, and conda environment.
-2. Quality control using fastqc
-3. Indexing reference genome using bwa and align using bwa-mem
+Installing required environment and packages is important prior working on SNP calling. AI provides the basic requirements for SNP calling, including installing conda environment (activating snps environment), fastqc, Trim Galore, samtools, and bcftools. And in my results, it also includes installing GATK and Picards, although it is different from the labs (may be it is because the prompt). Conda is used to create an environment and manage the software packages and their dependencies, helping prevent conflicts between different software versions. Fastqc is used to check the quality of reads. Trim Galore is for cleaning the sequences, it is like fastp that is used in the labs. Samtools is used for working with sequence alignment files, such as reading/writing/editing/indexing/viewing SAM/BAM/CRAM format. Bcftools is used for processing the variant information and perform variant calling and filtering.
+2. Organizing directory
+AI encouraged user to organize the working directory, including directory for storing the raw reads, reference, qc files, trimmed reads, bam files, gvcf files, vcf files, and log. Because the analysis involves multiple types of files, intermediate results, and software outputs, being organized with files is also important to sort the files and easy to track or find in in the later analysis. It also avoid to overwriting files accidentally, using the wrong input files, or confusing results from different samples. AI also encourage to make the input files in correct formats. This is good as some packages required specific formats, names, etc.
+3. General steps for SNP calling 
+AI provides codes that are generally used for SNP calling, from quality control to filtering the SNPs using different parameter. It gives us options for each step especially in filtering process.
 
 > Three things you don't understand and would want to learn more about before using. Or do you understand all of it? If so be ready to answer questions about it.
 1. bcftools vs GATK. What are the main differences and when should I choose them?
 Although general steps are quite same with the lecture, using my prompt, AI provides me to call SNPs using GATK instead. Because it is totally different from what I learned from the class, I might need brief explanation about GATK including grouping reads, mark the duplicates using picards, parameters for calling using GATK as well as filtering parameters.
-2. What is Picard for?
+2. What is Picard for? Which one is more recommended, using fastp or Trim Galore?
 3. I do not think I learned command `tabix`
 
 > How specifically would you assess the results of this pipeline for accuracy?
